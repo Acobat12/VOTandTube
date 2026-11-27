@@ -1,0 +1,15 @@
+<resources>
+    <string name="vot_reprocessing">Requesting a new translation; checking whether the service accepted reprocessing.</string>
+    <string name="vot_reprocess_not_accepted">Yandex returned ready audio without confirming new processing, including after the original VOT retry. The old audio was not enabled. A client cannot guarantee clearing the service cache.</string>
+    <string name="vot_request_memory">Audio reused from app memory. No new VOT API request.</string>
+    <string name="vot_request_pending">Selected API: %1$s. No request sent yet.</string>
+    <string name="vot_request_actual">API: %1$s\nRequests: %2$d · %3$s · %4$s</string>
+    <string name="vot_request_sending">sending</string>
+    <string name="vot_request_failed">network request failed</string>
+    <string name="vot_request_force_new">New translation requested; local audio cache excluded.</string>
+    <string name="vot_endpoint_session">session</string>
+    <string name="vot_endpoint_translate">translate</string>
+    <string name="vot_endpoint_upload">audio upload</string>
+    <string name="vot_audio_server_url">Audio: unchanged address returned by the service.</string>
+    <item name="vot_settings_diagnostics" type="id" />
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="youtube_access_status_key" translatable="false">youtube_access_status</string>
+    <string name="youtube_access_reset_key" translatable="false">youtube_access_reset</string>
+    <string name="youtube_access_title">YouTube access method</string>
+    <string name="youtube_access_default">Automatic. Starts with the supported NewPipe profile; no playback-confirmed method saved yet.</string>
+    <string name="youtube_access_saved">Automatic. Last playback-confirmed method: %1$s. Last delivery: %2$s. Kept across app restarts until a relevant failure.</string>
+    <string name="youtube_access_reset">Reset saved YouTube method</string>
+    <string name="youtube_access_reset_hint">Reset automatic selection and temporary exclusions for the next video. Does not change accounts, translation or the current playback.</string>
+    <string name="youtube_access_reset_done">YouTube method reset for the next load</string>
+    <string name="youtube_access_switching">Trying another compatible YouTube method</string>
+    <string name="youtube_access_unavailable">No compatible YouTube method is currently available. YouTube rejected the tested requests or methods are temporarily excluded for up to 10 minutes. This does not prove a network-wide IP block. Retry later or reset the method under Settings → Video and audio. Translation and Yandex sign-in are separate.</string>
+</resources>

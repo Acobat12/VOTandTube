@@ -1,0 +1,6 @@
+<resources>
+    <style name="OpeningTheme" parent="Base.OpeningTheme">
+        <item name="android:windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/voxora_mark</item>
+    </style>
+</resources>

@@ -1,0 +1,3 @@
+<resources>
+    <string name="stream_refresh_retry">YouTube отклонил поток. Обновляем ссылку с сохранением позиции…</string>
+</resources>

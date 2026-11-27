@@ -1,0 +1,16 @@
+<resources>
+    <string name="vot_settings_intro">Выберите языки и озвучку, затем запустите перевод.</string>
+    <string name="vot_language_auto_short">Авто</string>
+    <string name="vot_group_languages">Языки перевода</string>
+    <string name="vot_group_voice">Озвучка</string>
+    <string name="vot_group_volume">Громкость</string>
+    <string name="vot_group_advanced">Дополнительно</string>
+    <string name="vot_account_label">Аккаунт Яндекса</string>
+    <string name="vot_original_audio_label">Оригинальное аудио</string>
+    <string name="vot_translated_audio_label">Переведённая озвучка</string>
+    <string name="vot_proxy">Использовать прокси VOT</string>
+    <string name="vot_proxy_hint">Только API VOT. Готовая озвучка загружается по адресу сервиса. Не исправляет ошибки воспроизведения и входа YouTube.</string>
+    <string name="vot_proxy_warning_title">Включить сторонний прокси VOT?</string>
+    <string name="vot_proxy_warning">Запросы API, ссылки на видео и отправляемое исходное аудио будут проходить через vot-worker.kload.workers.dev — прокси из исходного проекта VOT. При использовании живых голосов этот сервер также получает токен доступа Яндекса для передачи запроса. Готовая озвучка загружается по исходному адресу, полученному от сервиса. Видео YouTube, SponsorBlock и страницы входа остаются прямыми. Включайте только при доверии к этому прокси. Кнопка «Перевести / включить» отменяет прежний запрос перевода и запускает новый на выбранном API. Само переключение не меняет маршрут активного запроса.</string>
+    <string name="vot_proxy_confirm">Включить прокси</string>
+</resources>

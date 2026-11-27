@@ -1,0 +1,26 @@
+{
+  "name": "newpipe-vot-android-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "vite build --config vite.config.ts",
+    "pretest": "npm run build",
+    "test": "node --test scripts/test-android-engine.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@vot.js/core": "2.4.20",
+    "@vot.js/ext": "2.4.18",
+    "@vot.js/shared": "2.4.18"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.2",
+    "typescript": "5.9.3",
+    "vite": "8.1.3"
+  }
+}

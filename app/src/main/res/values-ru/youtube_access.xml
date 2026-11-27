@@ -1,0 +1,10 @@
+<resources>
+    <string name="youtube_access_title">Способ получения YouTube</string>
+    <string name="youtube_access_default">Автоматически. Начинаем со штатного профиля NewPipe; способ с подтверждённым воспроизведением ещё не сохранён.</string>
+    <string name="youtube_access_saved">Автоматически. Последний проверенный воспроизведением способ: %1$s. Последняя доставка: %2$s. Сохраняется после перезапуска до подходящей ошибки.</string>
+    <string name="youtube_access_reset">Сбросить сохранённый способ YouTube</string>
+    <string name="youtube_access_reset_hint">Сбросить автовыбор и временные исключения для следующей загрузки. Аккаунты, перевод и текущее воспроизведение не изменятся.</string>
+    <string name="youtube_access_reset_done">Способ YouTube сброшен для следующей загрузки</string>
+    <string name="youtube_access_switching">Проверяем другой совместимый способ YouTube</string>
+    <string name="youtube_access_unavailable">Рабочий совместимый способ YouTube сейчас не найден. Проверенные запросы отклонены сервисом или способы временно исключены, максимум на 10 минут. Это не доказывает блокировку всего IP-адреса. Повторите позже или сбросьте способ: Настройки → Видео и аудио. Перевод и вход в Яндекс работают отдельно.</string>
+</resources>

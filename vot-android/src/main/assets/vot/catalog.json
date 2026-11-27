@@ -1,0 +1,24 @@
+{
+  "sourceLanguages": [
+    "auto",
+    "ru",
+    "en",
+    "zh",
+    "ko",
+    "lt",
+    "lv",
+    "ar",
+    "fr",
+    "it",
+    "es",
+    "de",
+    "ja"
+  ],
+  "targetLanguages": [
+    "ru",
+    "en",
+    "kk"
+  ],
+  "oauthClientId": "b4dd2893e5ec40bf835cc0615b2992e3",
+  "oauthRedirectUri": "https://oauth.yandex.ru/verification_code"
+}

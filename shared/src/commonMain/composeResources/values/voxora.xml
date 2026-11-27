@@ -1,0 +1,11 @@
+<resources>
+    <string name="voxora_about_description">Video and audio with synchronized VOT voice-over translation, language selection, and standard or lively voices.</string>
+    <string name="voxora_service_notice">Translation requires internet and external services. Lively voices may require a Yandex account and service access. This is an independent application, not an official Yandex client.</string>
+    <string name="voxora_attribution">Based on NewPipe (GPL-3.0-or-later) and Voice-over Translation by sodapng and ilyhalight (MIT). Original contributors retain their copyrights.</string>
+    <string name="voxora_author">Modification by %1$s</string>
+    <string name="voxora_project">VOTandTube on GitHub</string>
+    <string name="voxora_project_description">Source code and project information.</string>
+    <string name="voxora_issues">Report a VOTandTube issue</string>
+    <string name="voxora_issues_description">Report problems with this fork, including VOT integration.</string>
+    <string name="voxora_license_title">VOTandTube and open-source licenses</string>
+</resources>

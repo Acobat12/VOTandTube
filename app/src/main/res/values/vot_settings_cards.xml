@@ -1,0 +1,29 @@
+<resources>
+    <string name="vot_settings_intro">Choose languages and voice mode, then start translation.</string>
+    <string name="vot_language_auto_short">Auto</string>
+    <string name="vot_group_languages">Translation languages</string>
+    <string name="vot_group_voice">Voice-over</string>
+    <string name="vot_group_volume">Volume</string>
+    <string name="vot_group_advanced">Advanced</string>
+    <string name="vot_account_label">Yandex account</string>
+    <string name="vot_original_audio_label">Original audio</string>
+    <string name="vot_translated_audio_label">Translated audio</string>
+    <string name="vot_percent">%1$d%%</string>
+    <string name="vot_proxy">Use VOT proxy</string>
+    <string name="vot_proxy_hint">VOT API only. Ready audio uses the address returned by the service. Does not fix YouTube playback or sign-in errors.</string>
+    <string name="vot_proxy_warning_title">Enable third-party VOT proxy?</string>
+    <string name="vot_proxy_warning">API requests, video links and uploaded source audio will pass through vot-worker.kload.workers.dev, the proxy configured in the original VOT project. When lively voices are used, this server also receives your Yandex access token to forward the request. Ready translated audio uses the original address returned by the service. YouTube playback, SponsorBlock and sign-in pages remain direct. Enable only if you trust this proxy. Translate / enable cancels the previous translation request and starts on the selected API. Changing this switch alone does not reroute an active request.</string>
+    <string name="vot_proxy_confirm">Enable proxy</string>
+    <item name="vot_settings_status" type="id" />
+    <item name="vot_settings_source" type="id" />
+    <item name="vot_settings_target" type="id" />
+    <item name="vot_settings_voice" type="id" />
+    <item name="vot_settings_account" type="id" />
+    <item name="vot_settings_original_volume" type="id" />
+    <item name="vot_settings_translation_volume" type="id" />
+    <item name="vot_settings_bypass" type="id" />
+    <item name="vot_settings_proxy" type="id" />
+    <item name="vot_settings_start" type="id" />
+    <item name="vot_settings_stop" type="id" />
+    <item name="vot_settings_close" type="id" />
+</resources>

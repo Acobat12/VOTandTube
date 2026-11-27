@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vot_login_interrupted">Sign-in was interrupted while saving its result. Start direct sign-in again; the previous authorization code will not be reused.</string>
+    <string name="vot_login_browser_waiting">Finish sign-in and allow access for YoutubeAndroid. The browser returns the result to VOTandTube through its Android callback; no code copying is needed. If asked to open an app, choose VOTandTube and confirm. Returning with Back before granting access does not complete sign-in.</string>
+    <string name="vot_sdk_native">Sign in through a Yandex app</string>
+    <string name="vot_sdk_embedded">Sign in inside VOTandTube</string>
+    <string name="vot_sdk_browser">Browser: Google and other accounts</string>
+    <string name="vot_sdk_hint">For direct Yandex sign-in, stay inside VOTandTube. For Google and other external accounts, use the browser option and allow access for YoutubeAndroid. Signing into your account alone does not yet grant VOTandTube a token. A supported Yandex app can also complete sign-in; if none is installed, that option opens a browser.</string>
+    <string name="vot_sdk_not_configured">Automatic sign-in is not configured in this APK yet. The developer must connect an Android OAuth client once. Users do not need to create an application. Direct Yandex sign-in inside the app remains available.</string>
+    <string name="vot_sdk_waiting">Complete sign-in and allow access in Yandex. VOTandTube receives and saves the token automatically. Do not copy a code or share a page.</string>
+    <string name="vot_sdk_cancelled">No new token was received. If you returned from the browser before allowing access for YoutubeAndroid, tap the browser option again to finish sign-in. Previously saved sign-in was not removed.</string>
+    <string name="vot_sdk_network_error">Could not contact Yandex. Check the connection and try again.</string>
+    <string name="vot_sdk_error">Yandex did not complete sign-in. Try another method. The developer must check Android OAuth registration if this continues.</string>
+    <string name="vot_sdk_storage_error">Could not save the token securely. Sign-in has not been completed.</string>
+    <string name="vot_sdk_external_required">Continue in the browser for this external account. VOTandTube will open the Yandex sign-in request directly; you do not need to choose a method again. Finish sign-in and allow access for YoutubeAndroid.</string>
+</resources>

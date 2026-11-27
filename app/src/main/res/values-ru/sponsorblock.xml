@@ -1,0 +1,22 @@
+<resources>
+    <string name="sponsorblock_enable">Автоматически пропускать сегменты</string>
+    <string name="sponsorblock_summary">Пропускать рекламные вставки в видео YouTube. При включении сервису sponsor.ajay.app передаются ID видео и выбранные категории. Токен Яндекса не передаётся.</string>
+    <string name="sponsorblock_categories_title">Что пропускать</string>
+    <string name="sponsorblock_categories_summary">По умолчанию только спонсорская реклама. Пустой выбор отключает пропуски. Работает во встроенном плеере, в том числе в фоне.</string>
+    <string name="sponsorblock_attribution_title">Данные SponsorBlock и лицензия</string>
+    <string name="sponsorblock_attribution">Используются данные сообщества SponsorBlock с https://sponsor.ajay.app по лицензии CC BY-NC-SA 4.0. Границы сегментов могут быть неточными.</string>
+    <string name="sponsorblock_skipped">SponsorBlock: сегмент пропущен</string>
+    <string name="sponsorblock_ready">SponsorBlock: автопропуск готов</string>
+    <string name="sponsorblock_no_segments">SponsorBlock: подходящих сегментов нет</string>
+    <string name="sponsorblock_unavailable">SponsorBlock недоступен. Воспроизведение продолжится без пропусков.</string>
+    <string-array name="sponsorblock_category_names">
+        <item>Спонсорская реклама</item>
+        <item>Самореклама</item>
+        <item>Просьбы подписаться и поставить лайк</item>
+        <item>Заставки и вступления</item>
+        <item>Концовки</item>
+        <item>Анонсы и повторы</item>
+        <item>Немузыкальные части клипов</item>
+        <item>Не относящиеся к теме вставки</item>
+    </string-array>
+</resources>

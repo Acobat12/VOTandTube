@@ -1,0 +1,14 @@
+<resources>
+    <string name="vot_reprocessing">Запрашиваем новый перевод; проверяем, принял ли сервис повторную обработку.</string>
+    <string name="vot_reprocess_not_accepted">Яндекс вернул готовую озвучку, не подтвердив новую обработку, в том числе после повторного запроса из VOT. Старая озвучка не включена. Приложение не может гарантировать очистку кеша сервиса.</string>
+    <string name="vot_request_memory">Озвучка взята из памяти приложения. Нового запроса к API VOT не было.</string>
+    <string name="vot_request_pending">Выбран API: %1$s. Запрос ещё не отправлен.</string>
+    <string name="vot_request_actual">API: %1$s\nЗапросов: %2$d · %3$s · %4$s</string>
+    <string name="vot_request_sending">отправляется</string>
+    <string name="vot_request_failed">сетевая ошибка запроса</string>
+    <string name="vot_request_force_new">Запрошен новый перевод; локальный кеш озвучки исключён.</string>
+    <string name="vot_endpoint_session">сессия</string>
+    <string name="vot_endpoint_translate">translate</string>
+    <string name="vot_endpoint_upload">отправка аудио</string>
+    <string name="vot_audio_server_url">Озвучка: по исходному адресу, полученному от сервиса.</string>
+</resources>

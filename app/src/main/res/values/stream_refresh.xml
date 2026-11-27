@@ -1,0 +1,3 @@
+<resources>
+    <string name="stream_refresh_retry">YouTube rejected the stream. Refreshing the link and preserving your position...</string>
+</resources>

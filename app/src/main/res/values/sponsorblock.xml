@@ -1,0 +1,35 @@
+<resources>
+    <string name="sponsorblock_enable">Automatically skip segments</string>
+    <string name="sponsorblock_summary">Skip sponsored segments in YouTube videos. When enabled, video IDs and selected categories are sent to sponsor.ajay.app. No Yandex token is sent.</string>
+    <string name="sponsorblock_categories_title">Categories to skip</string>
+    <string name="sponsorblock_categories_summary">Only sponsorships by default. An empty selection disables skipping. Works in the built-in player, including background playback.</string>
+    <string name="sponsorblock_attribution_title">SponsorBlock data and license</string>
+    <string name="sponsorblock_attribution">Uses SponsorBlock community data from https://sponsor.ajay.app under CC BY-NC-SA 4.0. Segment boundaries may be inaccurate.</string>
+    <string name="sponsorblock_skipped">SponsorBlock: segment skipped</string>
+    <string name="sponsorblock_ready">SponsorBlock: automatic skipping ready</string>
+    <string name="sponsorblock_no_segments">SponsorBlock: no matching segments</string>
+    <string name="sponsorblock_unavailable">SponsorBlock unavailable. Playback will continue without skipping.</string>
+    <string-array name="sponsorblock_category_names">
+        <item>Sponsorships</item>
+        <item>Self-promotion</item>
+        <item>Subscribe and like reminders</item>
+        <item>Intros</item>
+        <item>Outros</item>
+        <item>Previews and recaps</item>
+        <item>Non-music sections in music videos</item>
+        <item>Filler</item>
+    </string-array>
+    <string-array name="sponsorblock_category_values" translatable="false">
+        <item>sponsor</item>
+        <item>selfpromo</item>
+        <item>interaction</item>
+        <item>intro</item>
+        <item>outro</item>
+        <item>preview</item>
+        <item>music_offtopic</item>
+        <item>filler</item>
+    </string-array>
+    <string-array name="sponsorblock_default_categories" translatable="false">
+        <item>sponsor</item>
+    </string-array>
+</resources>

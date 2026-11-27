@@ -1,0 +1,11 @@
+<resources>
+    <string name="voxora_about_description">Видео и аудио с синхронным закадровым переводом VOT, выбором языков, обычными и живыми голосами.</string>
+    <string name="voxora_service_notice">Для перевода нужны интернет и внешние сервисы. Живые голоса могут требовать аккаунт Яндекса и доступ к сервису. Это независимое приложение, а не официальный клиент Яндекса.</string>
+    <string name="voxora_attribution">На основе NewPipe (GPL-3.0-or-later) и Voice-over Translation авторов sodapng и ilyhalight (MIT). Авторские права исходных разработчиков сохраняются.</string>
+    <string name="voxora_author">Автор модификации: %1$s</string>
+    <string name="voxora_project">VOTandTube на GitHub</string>
+    <string name="voxora_project_description">Исходники и информация о проекте.</string>
+    <string name="voxora_issues">Сообщить об ошибке VOTandTube</string>
+    <string name="voxora_issues_description">Сообщения об ошибках этого форка, включая интеграцию VOT.</string>
+    <string name="voxora_license_title">VOTandTube и открытые лицензии</string>
+</resources>
